@@ -63,7 +63,7 @@ Diagram kelas lengkap tersedia di [`doc/uml_class_diagram.png`](doc/uml_class_di
 ```
 proyek-pbo-kelompok-11/
 ├── include/    # Berkas header (.h)
-├── src/        # Implementasi C++ (.cpp) dan versi web (index.html)
+├── src/        # Implementasi C++ (.cpp) dan versi web (.html)
 ├── test/       # Pengujian skenario dan program demo
 ├── doc/        # Laporan akhir dan diagram UML
 └── README.md
